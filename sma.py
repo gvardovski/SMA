@@ -18,7 +18,7 @@ def check_if_config_file_exist(path):
                 sys.exit("\nCreate your Configuration file and try once more time!")
             elif choise == "Y":
                 with open(path, "w") as file:
-                    file.write("{'Data_filename': '*.csv', 'RSI': {'length': 7, 'overbought': 70, 'oversold': 30}, 'Trade': {'size': 1, 'size_type': 'amount'}, 'Broker': {'fees': 0.0003, 'fixed_fees': 0}, 'Slippage': 0.02, 'Initial_cash': 55000, 'Frequency': '1h'}")
+                    file.write("{'Data_filename': '*.csv', 'SMA': {'len_short': 50, 'len_long': 200}, 'Trade': {'size': 1, 'size_type': 'amount'}, 'Broker': {'fees': 0.0003, 'fixed_fees': 0}, 'Slippage': 0.02, 'Initial_cash': 55000, 'Frequency': '1h'}")
             else:
                 type_choise()
         type_choise()
